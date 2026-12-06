@@ -510,7 +510,7 @@ document.addEventListener('DOMContentLoaded', () => {
     calendarBtn.addEventListener('click', () => {
       const title = 'حفل زفاف أحمد بدر & شهد';
       const description = 'يتشرف العروسان بدعوتكم لحضور حفل زفافهم المبارك';
-      const location = 'نادي المهندسين، الإسكندرية';
+      const location = 'قاعة ديفا هول (DIVA HALL) - نادي المهندسين، الإسكندرية';
       const start = '20270325T200000';
       const end = '20270325T230000';
 
